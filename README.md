@@ -3,7 +3,7 @@
 A full-stack operational workforce scheduling application built for managing monthly rosters across multiple D2C brands, processes, and operational pods—combining a deterministic TypeScript scheduling engine, a 12-table normalized PostgreSQL schema, tiered workload-aware backup recommendations, and on-demand AI conflict explanations.
 
 * **Live Application:** https://rooster-management-five.vercel.app/
-* **GitHub Repository:** https://github.com/Rohit-labs/Roster-Management.git
+* **GitHub Repository:** https://github.com/Rohit-labs/rooster-management
 * **Demo Video:** [Add Demo Video Link]
 
 ---
@@ -86,8 +86,8 @@ The seeded dataset (`supabase/seed.sql`) models realistic D2C operations:
 
 ### 2. Clone & Install
 ```bash
-git clone https://github.com/Rohit-labs/Roster-Management.git
-cd Roster-Management
+git clone https://github.com/Rohit-labs/rooster-management.git
+cd rooster-management
 npm install
 ```
 
